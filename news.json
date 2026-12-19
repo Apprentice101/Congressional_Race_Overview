@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:15:50.738733+00:00",
+  "generated_at": "2026-12-19T20:42:45.694578+00:00",
   "queries": [
     "2026 congressional election",
     "2026 midterm elections House",
@@ -9,6 +9,36 @@
     "Votebeat"
   ],
   "items": [
+    {
+      "title": "Trump, again, fuels conspiracy theories that midterms were stolen from Republicans",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTFczTDhsTzlIbWowODFpTVRYdGE0UTFRS0taRTRUclZ2OWxDTFNaeG1jQUdaWER5NVZxYkpCemwwUTNsTF9kRDZaZFQta2NUbTJlZXBkZXktVmp4ZTBiOGJzWFZlQWJoTTVBaFBGTGotMmVVM1hFYy1uSmo3RGtuR2hhc2lIMHVHbk1seFVweG5YbjBmUWJRc1lfYjZoVnFaOGZmYmtiM3JjQ3BDZGlnWHhn?oc=5",
+      "source": "Democracy Docket",
+      "published": "2026-12-19T16:44:05+00:00"
+    },
+    {
+      "title": "US intelligence completes 2026 midterm assessment, sends classified report to Trump",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ3BFemhNMHhpMzRnUTBlY1Itb2JUSzR4aUtXNVVKTGJzTlV2eDlGdlg2aGJ1UHNROF9aemdYOTVmLWpOWUFtQllyYkpuZ2JrR3NQakUyUHpIQ0h6UHpObFY1eVhaazRpQTd4OGlsY2xScnNJU1hPcmV5eGlvTnFhcUhabGJrTHJCS0tuRWJJUjdreGJ5dkIwNXBzRHpEeGdhZjdpT2V6bUVjZzRRN3NrNWh30gG3AUFVX3lxTFA0T1p3ZldmbUpCdHhsb3RSZDZqWV9pb3dPUkgtZEJ4NVlROXZfcFFKTlZGZ2JVdUJSbXBwbkpneElwaFFFc2FjX2lZNVdxcVI4REdEcVF3SzlOQU5Rcl96V0pEN1BmdzJUVGl3Y1lQX2xXLTloQ1pYZWRidzVSTFFTeTZ4ZXRVYk1uWHd0a1M2SDJwZG9JSVhYdEtoenVnOC10bWlhWDJkUk5SX3RYa2Yyb2JFeXBWMA?oc=5",
+      "source": "Fox News",
+      "published": "2026-12-19T15:05:18+00:00"
+    },
+    {
+      "title": "Trump reposts claim that US military recorded 'steal' in 2026 midterm elections",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSW85dzVGbWFqSXpVTmdWczlDbVdiOVlXSlhldVJxTTVjVUVzLXFWa1hjNXU0WVJ3bUt0SzhRYnZNRS1uTERjc0l6dExaOHhqamotSWU0Y1FZbU9NUmdSd241YlJoT1RxTGFjY2RYakhGYU5veDFoQnl6UXFESUVMYTVyTUdtc3ZfSS1ZUTNFTmxYZjFCR3BOQ3Q5UFQ4Y1NIbTYwVE5hb9IBrAFBVV95cUxPcm1NQ0xQM2VjYjNYQk9qdmpva1ZBYW83bVpUTGhpVTlsRW9GYWxobXRFX3p6UEZ0bGl3LXdUR2tFQ2FmX0FIcXRrT3lMclZ2clFzcndBUFp6bjRTcTg4QzBWRldtOGR6WXpnTlNuNUl3X2RLN2czWFRZY21GWmJGVjVzYmt4RW5aTUNrRmlkdmpBWERhN0dSRUd1UDNwX0xQYkxYNkkyeWs0a3pG?oc=5",
+      "source": "WION",
+      "published": "2026-12-19T10:11:01+00:00"
+    },
+    {
+      "title": "Defying Trump, Republican Congress quickly overrides his Epstein veto",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMWZGTFVXMjliT1ZYVjkwcWNxZk9jbkJJN0llVzNVWURUTFBRcEI4d1lPcW9Ba1UzZmJXWVhfUnhLeWVqUl82YUF6RUFRUHVha0FGazZsSGUxUlNfb0Y1X3B5VE1QajNDdy1aN2hSTWxabVNZY2JRZWFTWDBDVlZIdEVITV9GMjJoVFJ1Z3J3VlJGU1o4YnVPVG5WcThqSVNES1hPTUhUWlp2bkQzMFln?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-19T07:44:58+00:00"
+    },
+    {
+      "title": "The 2026 Races That Could Determine Senate Control",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQXA4NFRGMTNScXBsMTJ4a0FIVXJjdWNfck05ODdTX1YyR2pXYW1lcmJwcFQtY3RFNXE1QmZHb2VlX2tjRGpaaHlvZ2s0VXZrU3BMOGFYUmZhQXZRZU1zQ0JlSWxTVFNCMmhiZXlMRDA5NVdQRnphUTU0RnlwODJQMEo3ZTVBYkx3WGtpeUN0Qm0xRVhR?oc=5",
+      "source": "WSJ",
+      "published": "2026-12-18T21:02:32+00:00"
+    },
     {
       "title": "Exclusive / Husted weighs another Senate bid against Brown",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPT2tRemlMaEUtRlVfc2ZOT0NRUmtqbjJBdmE4VGRfT3d4V0tZYVBXRDNlWnNDNmNfTEpLS0NYMXI5cEJ3SS0xMkJUa3A5SmpLWllKdkNKcWdzUHpINFpYNTU2WXJrajVUTXpmQmQ0TlJxWkdhRnZ4ZU1qYnlOSF81Y0R5U2ZncTNPZ21MdnBweTl2R2c?oc=5",
@@ -40,12 +70,6 @@
       "published": "2026-12-17T23:23:51+00:00"
     },
     {
-      "title": "Defying Trump, Republican Congress quickly overrides his Epstein veto",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMWZGTFVXMjliT1ZYVjkwcWNxZk9jbkJJN0llVzNVWURUTFBRcEI4d1lPcW9Ba1UzZmJXWVhfUnhLeWVqUl82YUF6RUFRUHVha0FGazZsSGUxUlNfb0Y1X3B5VE1QajNDdy1aN2hSTWxabVNZY2JRZWFTWDBDVlZIdEVITV9GMjJoVFJ1Z3J3VlJGU1o4YnVPVG5WcThqSVNES1hPTUhUWlp2bkQzMFln?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-17T22:24:48+00:00"
-    },
-    {
       "title": "What to expect from the 120th Congress starting in January, led by Democrats",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUt2eUl4UFgwR0FfS3NKTlZvbGYyNjBweVdyeUduZGR0WU9pRDkySFJNYXU2LXFmTGsxbXVNNENRSGpkbUJMZjhpWTg2SzJXNzluNHliX0NmQlJMbFpXcV8tNE5JTmNaczBNWDdiSnpqZzNQYy13Ykt1ZVdSUm5UTjRTbVlKNGl3NEdPZGZrbXZwQ1kzajkwZWlfdVVSMGFLRHVUQ0hreDUyUF9sMG5mNGw0QQ?oc=5",
       "source": "PBS",
@@ -70,16 +94,10 @@
       "published": "2026-12-17T17:42:00+00:00"
     },
     {
-      "title": "How Americans Voted in the 2026 Election by Race, Gender, Age and Education",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM1Jxc0lSUzI0NVB6SGd3d0tlX2R1akVfdmR6ejBVcndPNTFkNS1EQ1ZkNmJsRGh1bHZjZmlzeW0ySjRxcnpuY1FNY0RncVBwX2J3SmRzaGZGUFRUaG5ndEdhLWo0VVdTQmI1SHFqLTJxUkhSZUhIekNpN3FqOHhYV09fRQ?oc=5",
-      "source": "The New York Times",
-      "published": "2026-12-17T17:13:55+00:00"
-    },
-    {
-      "title": "Three Takeaways From The 2026 Midterm Election, Locally & Statewide",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxON3QtbzIzVHZrWHA2NDlsLTBMNlFuQVZ6bVk1dk1td0p3SGQtSEFlS0dRRnBXemFGdHVkY216bFViY21iOUEzODJ4dnFSSVN5Q0hMdFo0T0tTWWY5Z3ktMk1scU93ai1wRjJOODd1WE53clRxblpNWG56RXJET2h0SDZ0T1gyUnhLNzdhVWJTVVRmTGw5dlhDcDhSQWhPN0IyUzhidWI0ZGxSUmRLVk9xZHdJbGFMVkNVQWg3WTF2LUR0U0xnLXNYVExFWEtOZlVmbl9FTlRyaHNpaUU?oc=5",
-      "source": "Volume One",
-      "published": "2026-12-17T14:00:00+00:00"
+      "title": "See how Houston’s top 10 political donors spent millions in the 2026 midterms",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRWdtOTdncWd6eGdlb2pnWnFJQlhQampsTU9nUDg3d2MyeXJ5V2xoNXdEYnlHNHlTVnE2VG1wYl9EcVdqSGNDaTZnZjlOQnoxU2tldENqSWZMdWp3UnhFRTdaQmNRX3Rhd01OS2lIcDVvV3ZXNkp4bFhONmw2RUp6V0F4RElkRlo2TlBpUFpTMFNuRUE0eWZkVlpSZ01VWnU2WG1POG56U0ZDQ0Z6b0xR?oc=5",
+      "source": "Houston Chronicle",
+      "published": "2026-12-17T16:31:23+00:00"
     },
     {
       "title": "Supreme Court vacates lower court ruling against 2023 Alabama congressional map",
@@ -110,24 +128,6 @@
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOakg0V29fY3BzN1Q2WXMxZ0dIcnc0aGtyRGwwY0Zia29YY3V5OW1YeTBPX1V2cnhaVXgycmFZMlN1dlFmR09JRlNySU1YY04zb3NLNE5ReTlMYnA0Tl80b0s4X2tWTU5HZHlObm16SExtSWNOWk9iZzFaWldORHl4SA?oc=5",
       "source": "The New York Times",
       "published": "2026-12-17T02:27:22+00:00"
-    },
-    {
-      "title": "My 10 most shocking political moments of 2026",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13MmpVZklmRVlmMUFHbHJZcUhRcmZMd1NyMWhYUDFyaEhkRF9sdUNqcHhHVDdRcU5uUkVsM2tMYnd4a2lhelg4LVp1SDRiYmxTMUVIQVVZemtKWTRWWlVEdm9XRTVXUW1VMnRvaEozYjVZaGd1?oc=5",
-      "source": "Silver Bulletin",
-      "published": "2026-12-17T00:26:07+00:00"
-    },
-    {
-      "title": "Alaska investigation finds no criminal activity in US Senate race",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQS0tTEM5VEh1ZlZ2VVl5eXR4T3BKRkI1TkJoWFVsRHZ3Vnlub0pPdy05OHNBbWpjdVphVUwzbk02aEdiS20tb1BjTkpyNTEwZWpMLUhVWjB6eWZVdFNydS1wOGNsRzZ5S3lQSlVzUGRzakdZSHkza21SQ3pqRy05alhoblVzV1MxZFl2bHQ3SjhjWUN4TUlWUV9qb2NfR0xUOUdRRGRXTFBvUEFxSHE3MUJsUQ?oc=5",
-      "source": "USA Today",
-      "published": "2026-12-16T23:56:00+00:00"
-    },
-    {
-      "title": "Alaska authorities end probe into Senate race finding no criminal wrongdoing",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN3NsOUxzblVLcEpRMXpUR0hhMmNZbHlma0R1S1M4TVZIWDkzY1I3czdKY2pGZWVHMDVpcWE5elBzSUhMVE9SLVVlYklxR1NPeVNXMnNBcWRwXzRXejdkbnE0RVM5X0VJQnQ0SUd4dHBvMFdkSHhxX2NZZURiNGxtbkY0UDZGOTZLWE5zUXNFdmZMaGY3aVZ1WGtLWXNXemV1a01kbm5tTEZrUlhGMDQ3bjd1ZHpQUFllbnFVSEZhTllfZw?oc=5",
-      "source": "NBC News",
-      "published": "2026-12-16T21:53:38+00:00"
     }
   ]
 }
