@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T04:39:31.399071+00:00",
+  "generated_at": "2027-01-01T14:10:50.046262+00:00",
   "queries": [
     "2026 congressional election",
     "2026 midterm elections House",
@@ -9,6 +9,18 @@
     "Votebeat"
   ],
   "items": [
+    {
+      "title": "Curveballs abound in Colorado’s seismic, history-making political year",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT1R1dlRhU1lJTGdvN2RNUUVQeXJyN3dkY2Jxa0s0RklBVnZZVlAxRnE1Z1BRc2ItYnRmbm1oOHhoNWh1ZjFqVVNJQ1hhSlJqY2VEMEg3R1Bvc2RLRGs4MkhZeTBNQTFreUtDSUIyeGU5MU00MVlpTmZIbm9IR0Z4YW9EM09BMVRQd01EUnNXT1FHampyUE5oNHA5N0lURHRRNXM0cXJlUTRLRXg1TmgyTGgxdw?oc=5",
+      "source": "Colorado Politics",
+      "published": "2027-01-01T12:00:00+00:00"
+    },
+    {
+      "title": "2026 U.S. Senate Election Results",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ycUhlZzZ2V1lhd2pzVExlRFNUOVV5M0N6VHB5a2FuNFU2NDNaV0dSTV9hUVZTZHZCeVRjeWRWMnh0NUVIRW1vbmhfNFRsSVRqSWIwM21iUmMxTE4zYzhocm81ajd4U0x2R0R0Q1Bn?oc=5",
+      "source": "AP News",
+      "published": "2027-01-01T08:56:51+00:00"
+    },
     {
       "title": "Top Illinois political stories of 2026: Midterms, Benton, Welch, Ammons",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQlFCejVkSTM0S1NyUVIzX0NSYzFmVnJHcHdaLXJKQ29xczNQTjJuMHNtcjZJajZSRGtmUWpGQ214TXNxT3hicnNmdWNBRHo4SGtmOXVBZTlTQ2dUdzlmQ3lCeWZWMm41bEdSampJY2VyYkpVRkM0Wk9JMUNSSHBlbHlLR1J6TUNOWHB6R2wxLTQtVmc3RFVQVWJjM0lySzVL0gG0AUFVX3lxTE0xbW5EZjU1bG5fdUNKZHkyRVh5SmZnczh2WS0wcEtERVRWWDJodFluUmlJbXJsMy1aTVRNYkZVVThRdVpEa3FLQmNqTzYwRFBGMDA4LURLRVZEMTA2cElZaFZkUUUtaVNaaWgxZDhiZHdYSUxRRkJwT1pUUTRkS0xicnd5T3M3ZUU3aWY5WWFfbXdBbG1IN09aNi1lWHItQkNnQ3B6XzNSRXZBVWEwc0t2SmhsQg?oc=5",
@@ -22,6 +34,12 @@
       "published": "2026-12-31T23:47:00+00:00"
     },
     {
+      "title": "Midterm Elections 2026: Congress Polls, Charts and More",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
+      "source": "NBC News",
+      "published": "2026-12-31T23:30:24+00:00"
+    },
+    {
       "title": "Heated battles, historic elections highlight SC politics in 2026",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZXBHM0VjZ0UzNG5CMExnWnBDdy1PY0lOOUhvclFBeGpRQW55Q0daTWhhNVNReDRvVzE4TG53N21fazNHa1liME5xdXE5S0tNcm51eld4T2RJUnpZUkVaamdZZmVXUVJaNmZyVTVpMGc1Vk1ub3FEQVc5Y1FTdnVRRF93SS1GSEVLemJhUUttQm02c1QzOGR1OHBn0gGuAUFVX3lxTE9TdVhEQUdLWUV6U0tKUi1jeWpJajJqTnhGVmwtY2ZUR0tvdzlZQ1otbDlYUWR2cUxrU3phN256ZE9vMExLUndFaXNkU3VaY21fZXMzT005MmZCVTlpZC1qZlcta3JXRUY5OVRjcFlNMTNlTUx5SXFGRThnYXdGZmszSWJ3emRZWjhpazRGVnJ5NklGVEoyYXBFQ0x3MDRrU1k0UUZ0N25PWDJSV0pYQQ?oc=5",
       "source": "WIS News 10",
@@ -32,24 +50,6 @@
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcExDTGFmb2tubkY1eVUtWEF1OXFLZjBkMkQ0WmlybTN4bkN2ZmQzNE12MnBteXh6R0d2S3RockhuOGhfdzV1TzF5TV9IakFNVTBiZVVxcXUyTjFtNUgwYnFBS2Z0alBrSEdpVHpDS1VjbGUwSmx5aHV2VEdFdFF6XzFUUXg2YmJlLWwzRTdfcWUwZGVzRFVJVkFkbWpiMF9oVDdXR1hiaDhVTmR1dE1BVzN3?oc=5",
       "source": "The Texas Tribune",
       "published": "2026-12-31T21:49:01+00:00"
-    },
-    {
-      "title": "Has Donald Trump Followed the Will of the People Since the Midterms?",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0h3aFpFN216amJBaUl6OW5WM0tsdURPdXg4NmdiNHdQSlhZYkNGUmVPbENiS19MSjRIVmUxaHNnQ1NpX3FnRGVkRjdzRVN5Mk1Ia2I5S1lHYkdZN3d5NzJBMHVYRXlLOUlVQ1JrUHliZUR0SU9YbzRMVnptR2lSZFlXcEJtamtSVjZzYnM0YXl1bTdaQTRSaE54WEhDVV9ZanBUSjczX0hwelUzSjlrOU13?oc=5",
-      "source": "The Good Men Project",
-      "published": "2026-12-31T21:41:29+00:00"
-    },
-    {
-      "title": "Midterm Elections 2026: Congress Polls, Charts and More",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
-      "source": "NBC News",
-      "published": "2026-12-31T21:00:23+00:00"
-    },
-    {
-      "title": "Looking back on 2026: Maine politics take national stage",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMkNpbnNCWkd6eEhZRkZHYkRsMFJFajIza3JJa2RSUTBQeTA1emNQRDQtNjhtWUpwVEZGVm5yVzA0RUJOYmVNY3BJSm9mWDQ0d1hXYXc4M3FNTVpHaldnM0FWTEIxd2tjWGt5ZzF3cy03dG1HTnV2VkI4c2tTZldJX3BSSmtDc25Cc1M5dXViWG_SAZYBQVVfeXFMTkdVZHhVckN5X1NBZmdJNWhPUllHd0hNcEZtdzR6VlQxSmRGejFyczUxNFF0a1lwMWI0aHpTUVl1ZHRBb1lGamdWdlB6MVA3WHd1LVF6NW5fUTVyRU43Sm1CM3I1eXRVZEpjcVE2UUF4anBwV3M5QkpFYVh4MUlMdGVHNHlOc0FsaFpmMlJNRVJ1RmVObll3?oc=5",
-      "source": "The Center Square",
-      "published": "2026-12-31T18:36:00+00:00"
     },
     {
       "title": "Looking back at Maine's biggest political races in 2026",
@@ -82,6 +82,12 @@
       "published": "2026-12-31T12:22:00+00:00"
     },
     {
+      "title": "The 2026 Races That Could Determine Senate Control",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQXA4NFRGMTNScXBsMTJ4a0FIVXJjdWNfck05ODdTX1YyR2pXYW1lcmJwcFQtY3RFNXE1QmZHb2VlX2tjRGpaaHlvZ2s0VXZrU3BMOGFYUmZhQXZRZU1zQ0JlSWxTVFNCMmhiZXlMRDA5NVdQRnphUTU0RnlwODJQMEo3ZTVBYkx3WGtpeUN0Qm0xRVhR?oc=5",
+      "source": "WSJ",
+      "published": "2026-12-31T12:18:20+00:00"
+    },
+    {
       "title": "The biggest Indigenous political moments of 2026",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMGZwZkZBTDRUdmJnZlEtdjVIYXhuUXFoWV9GdkJCQmpRYzZHc01qM2RjdjBrWFhKLXY4ckRPeWltbkhGNEljbjZUZFQ3cG42V0F6UnNzYVA1SkZ1cEhFaGI1T3lzbjJVTmZXb08xdk92Qm5ZSFVZQ1JYVkFqcUViWVZ1Y3Y?oc=5",
       "source": "ICT News",
@@ -92,6 +98,12 @@
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNY1A5Y002dkpEY2lYb1U5bmtmbFV1cENHMjE4dGVnTDVzSE1JTEdIVGZVRzhXcmlxbkdGZHJ5eFR0RnAzOU9GejhCWk5ZeXREd0laeXItQVYtcjdoMTBCV19MMWx1cTU3aWZpTDhudUkyNVBrU3N0SXAtbUY0NXB1TUpHNFVDZEg5QkZVejRUam91WE5oYThoZ3M2YkVyZlVpb3k4NmNqbnJZS2N3VWREX1dMNXFaVUhjX3ExU3RIVDBiU1JtN2pYaEZQWWc2RXdEMEJDYTVB?oc=5",
       "source": "The Texan",
       "published": "2026-12-31T11:08:00+00:00"
+    },
+    {
+      "title": "Gun Violence by the Numbers in 2026",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VbHdWVE41QmU3WGtRVTQxRmc4RTJ2eVdHeXhVaVFNNmNfTklreW04TXhWMVBYM2tmaUNZczlmSVVLdG9qVzNIRjhleFVVM3Y3WWhvUkRJSDZmNkdfd2pxQmR3OXk5R2Zib3U2M3ZnejlHeEJfYW15R1dQYzFBTUU?oc=5",
+      "source": "The Trace",
+      "published": "2026-12-31T11:01:43+00:00"
     },
     {
       "title": "From TV anchor to Congress: Ryan Elijah's transformative 2026",
@@ -106,28 +118,16 @@
       "published": "2026-12-31T09:38:40+00:00"
     },
     {
+      "title": "Top Stories Of 2026: Elections Lead To Change In W.Va. Politics",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ1NGTEN0QVh2NVNabFkxZzk4eWlSVVpXSkdjSE9aNVMyVFA3Y0VzQnkzeGJaRkFOdC02WlAxU21zSTBKTFJhOXM0dG1oU01QVlV6dERZYlRZN1hoUnd5N1cwYk1kWjVsUU1yb0RjOXZJOERkLTNBZDNRVDI5Y05CV2gxd3lQa0ZIWndWQ254eEJrdDBDMnc0TEFUMlQ0bjNZSWhGVmFUcW1qV3N1Z2M5aFJrTXZuamxSbHY4YnJlTQ?oc=5",
+      "source": "The Intelligencer",
+      "published": "2026-12-31T06:22:22+00:00"
+    },
+    {
       "title": "Top Stories: Ohio’s 2026 election year",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM0U4TUxNbldoc1d5eThlbFJfR2ZOVXNIX2trNGVfYlh1OHAzanVVMkstdUN0bU1UdjFwWm9Tbkc0NDlSUXBZaTFTOHpTNUVYWlZ3eThzTmVhZWdjajE2V3cxYkxGc2dudkctNlJsY05qcEdEM2dVREptcnY3b01SVGZWbGpQcXR30gGcAUFVX3lxTE1vdnJqdXVXeUZ2WXQwU0dJLVVHTm1xY2xnY1R4ajJJV01pMlF3NGlScWxzYW9OR2ZZUFlNeUJTaUJQcmtfZDBXOXN6dkN6TDhfQmxPVHZZcW9Kdm1BeUlyWVJZaDQ0SDEyVnRsX1JVemttRkJGYWxMZ0NVdDJscTBKNFg3V1dSN1MyV1ZhRGpPN1doazVBYUc4c0JYaA?oc=5",
       "source": "WLIO",
       "published": "2026-12-31T00:55:00+00:00"
-    },
-    {
-      "title": "Massachusetts voters said they want more government transparency. Lawmakers say not for them.",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYllOSkRYUmdqdnZLY0J5QzBBRjA0c0oxY3Jqb2tPQzYtZm9ldjQ1WWRCQVg3dDkwNzJSS2tKRjJkeU9IWWhhU3lIbmZyNndmX09Rb1FiN080cG9rVW5HdXJINFF1dVJFQ1BWRWVleWNrSVo4X3NCS2dVM21NbVBsQUNnRzJwQ0dtbTYwX1JtdVlwbDhmR012Ri1YM0ZkQ2JtWkZlQlF1NDdBTXBxOV93Q281STAzenM5NVZReVp0Y3M2YzQxWFQ2aw?oc=5",
-      "source": "PBS",
-      "published": "2026-12-30T20:07:28+00:00"
-    },
-    {
-      "title": "South Asians to Take Elected Offices Across the US In the New Year, a First In Some States",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbXd4T3FVSWNvdkl3Ukh2dWZ4V3E1bVdkWTRudTVzTG5ickNrQjNoR2stNkt1YldDT0QwZG95T01FS3M3a1BRLTRnZm9DdVNBZUN5VlRBTnQxblRjQ2U0cVE5TzlabXdpNkdRV3NldmZNRksyWGtqNFhIQ3BzU1pXWUpHbTNwX19xTGRMZW82SlFKbEQ2NmppT08xNXlSdDlMYTR3Q1lYMTkxZDJ5dC11ZTZjSWYzb0kzektJUktQT09Lc0prM1Y4?oc=5",
-      "source": "The Well News",
-      "published": "2026-12-30T15:28:47+00:00"
-    },
-    {
-      "title": "A look back inside 3 rooms that highlighted the unusual nature of Maine’s 2026 Senate race",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zaEduS2J3YWNjSW5PYVYxeHl0MGZsSDBfaFhSLWZ1aHcwVms0dFEwU0otc2VsQ0lRalhwd1FzWVZlbGFWaUpZdUh2ZzY1VWhWdVJ0YkFHV2o3MmxES2xvU1U2bEFnYUpPT1cw?oc=5",
-      "source": "The Maine Monitor",
-      "published": "2026-12-30T14:01:56+00:00"
     }
   ]
 }
