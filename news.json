@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:59:50.256282+00:00",
+  "generated_at": "2027-01-02T04:04:05.786275+00:00",
   "queries": [
     "2026 congressional election",
     "2026 midterm elections House",
@@ -9,6 +9,12 @@
     "Votebeat"
   ],
   "items": [
+    {
+      "title": "The 2026 Races That Could Determine Senate Control",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQXA4NFRGMTNScXBsMTJ4a0FIVXJjdWNfck05ODdTX1YyR2pXYW1lcmJwcFQtY3RFNXE1QmZHb2VlX2tjRGpaaHlvZ2s0VXZrU3BMOGFYUmZhQXZRZU1zQ0JlSWxTVFNCMmhiZXlMRDA5NVdQRnphUTU0RnlwODJQMEo3ZTVBYkx3WGtpeUN0Qm0xRVhR?oc=5",
+      "source": "WSJ",
+      "published": "2027-01-01T23:50:59+00:00"
+    },
     {
       "title": "Who Is Leading the Race for the White House as 2027 Begins? What Polls Show",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaG1henBBOWdKWlVTREJyLUJBa1prb0t4UmEyVktGUHhUWHNxVmpfNFFQXzE4TlAyUXhGWXlldUpWcnR6dklUTFQyc2ZhcDRPdmJKRm4tX0d2ZGtvRnZjaEhUZ2JWX0kzUXlEMWxTSTdqMHBNbHRiZnFqMDhmbTlsVzJpbVlPSDcwWXhWd2VsbHlPVTVDM1EwXzBTNDV1UnhkbFJPS1ZmM01uRXIx?oc=5",
@@ -44,12 +50,6 @@
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
       "source": "NBC News",
       "published": "2026-12-31T23:30:24+00:00"
-    },
-    {
-      "title": "Heated battles, historic elections highlight SC politics in 2026",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZXBHM0VjZ0UzNG5CMExnWnBDdy1PY0lOOUhvclFBeGpRQW55Q0daTWhhNVNReDRvVzE4TG53N21fazNHa1liME5xdXE5S0tNcm51eld4T2RJUnpZUkVaamdZZmVXUVJaNmZyVTVpMGc1Vk1ub3FEQVc5Y1FTdnVRRF93SS1GSEVLemJhUUttQm02c1QzOGR1OHBn0gGuAUFVX3lxTE9TdVhEQUdLWUV6U0tKUi1jeWpJajJqTnhGVmwtY2ZUR0tvdzlZQ1otbDlYUWR2cUxrU3phN256ZE9vMExLUndFaXNkU3VaY21fZXMzT005MmZCVTlpZC1qZlcta3JXRUY5OVRjcFlNMTNlTUx5SXFGRThnYXdGZmszSWJ3emRZWjhpazRGVnJ5NklGVEoyYXBFQ0x3MDRrU1k0UUZ0N25PWDJSV0pYQQ?oc=5",
-      "source": "WIS News 10",
-      "published": "2026-12-31T22:37:00+00:00"
     },
     {
       "title": "Democrats asks Texas House for new recount of HD 61 race",
@@ -88,18 +88,6 @@
       "published": "2026-12-31T14:38:40+00:00"
     },
     {
-      "title": "Alex Jobin’s top five Alabama stories of 2026",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMnhXUV9LeVluRjJYT3NqeHF3OFhONnFRLUJXckpieFRyamk2T2NEMTV1eEw3cGd3TUtRLW5YdGhwdmRBNFR2XzRLcmNNUV9jMk92U0VZV21ibTMyaVlRX3o2UUwyNUt5NzgyaWpZdVJoNDRiSGZidTJPdExPdDdtRU1xd3ZuMUx1eHdKLTFMeDFJRFk?oc=5",
-      "source": "Alabama Political Reporter",
-      "published": "2026-12-31T12:22:00+00:00"
-    },
-    {
-      "title": "The 2026 Races That Could Determine Senate Control",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQXA4NFRGMTNScXBsMTJ4a0FIVXJjdWNfck05ODdTX1YyR2pXYW1lcmJwcFQtY3RFNXE1QmZHb2VlX2tjRGpaaHlvZ2s0VXZrU3BMOGFYUmZhQXZRZU1zQ0JlSWxTVFNCMmhiZXlMRDA5NVdQRnphUTU0RnlwODJQMEo3ZTVBYkx3WGtpeUN0Qm0xRVhR?oc=5",
-      "source": "WSJ",
-      "published": "2026-12-31T12:18:20+00:00"
-    },
-    {
       "title": "The biggest Indigenous political moments of 2026",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMGZwZkZBTDRUdmJnZlEtdjVIYXhuUXFoWV9GdkJCQmpRYzZHc01qM2RjdjBrWFhKLXY4ckRPeWltbkhGNEljbjZUZFQ3cG42V0F6UnNzYVA1SkZ1cEhFaGI1T3lzbjJVTmZXb08xdk92Qm5ZSFVZQ1JYVkFqcUViWVZ1Y3Y?oc=5",
       "source": "ICT News",
@@ -128,6 +116,18 @@
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORXFhUGd0bnFNay03QnRTa3VOM255M2phQWV1SDRHTFN1TWVOcklPYjJzSFlwWC13SVI1eHVzZGhFU2pWYVQ3QWRpTDJEVVZxbFNLODdORHExYkNLUkZoNVN0dXRhanFsejQ2X29VSmVGSlNjWVpLRnZBemNUQ09Zd2YxMHZhX251UnpKaDZCWE1XTDBDeWFabTUzcTZBa1FQR1RVUF9Dc2ZRNjF1TS1XZzJyUnRxZXNIMHdyMTNrNHBoNHZaRWU4cDBIQnQ5SlVVS2c?oc=5",
       "source": "Kansas Reflector",
       "published": "2026-12-31T09:38:40+00:00"
+    },
+    {
+      "title": "Top Stories: Ohio’s 2026 election year",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM0U4TUxNbldoc1d5eThlbFJfR2ZOVXNIX2trNGVfYlh1OHAzanVVMkstdUN0bU1UdjFwWm9Tbkc0NDlSUXBZaTFTOHpTNUVYWlZ3eThzTmVhZWdjajE2V3cxYkxGc2dudkctNlJsY05qcEdEM2dVREptcnY3b01SVGZWbGpQcXR30gGcAUFVX3lxTE1vdnJqdXVXeUZ2WXQwU0dJLVVHTm1xY2xnY1R4ajJJV01pMlF3NGlScWxzYW9OR2ZZUFlNeUJTaUJQcmtfZDBXOXN6dkN6TDhfQmxPVHZZcW9Kdm1BeUlyWVJZaDQ0SDEyVnRsX1JVemttRkJGYWxMZ0NVdDJscTBKNFg3V1dSN1MyV1ZhRGpPN1doazVBYUc4c0JYaA?oc=5",
+      "source": "WLIO",
+      "published": "2026-12-31T00:55:00+00:00"
+    },
+    {
+      "title": "Massachusetts voters said they want more government transparency. Lawmakers say not for them.",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYllOSkRYUmdqdnZLY0J5QzBBRjA0c0oxY3Jqb2tPQzYtZm9ldjQ1WWRCQVg3dDkwNzJSS2tKRjJkeU9IWWhhU3lIbmZyNndmX09Rb1FiN080cG9rVW5HdXJINFF1dVJFQ1BWRWVleWNrSVo4X3NCS2dVM21NbVBsQUNnRzJwQ0dtbTYwX1JtdVlwbDhmR012Ri1YM0ZkQ2JtWkZlQlF1NDdBTXBxOV93Q281STAzenM5NVZReVp0Y3M2YzQxWFQ2aw?oc=5",
+      "source": "PBS",
+      "published": "2026-12-30T20:07:28+00:00"
     }
   ]
 }
